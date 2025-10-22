@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carnicería El Buen Corte</title>
+    <link rel="stylesheet" href="principal.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Montserrat:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- HEADER ASIMÉTRICO -->
+<header>
+    <div class="logo-header">
+        <h1>El Buen Corte</h1>
+    </div>
+    <nav class="nav-header">
+        <a href="cortes.html">Ver Cortes</a>
+        <a href="productos.html">Productos</a>
+        <a href="carrito.html">Carrito</a>
+        <a href="#contacto">Contacto</a>
+    </nav>
+</header>
+
+<!-- SECCIÓN HERO CON CARRUSEL LATERAL -->
+<section id="hero">
+    <div class="hero-left">
+        <h2>Carne Fresca y de Primera</h2>
+        <p>Directo a tu mesa en casa</p>
+        <a href="productos.html" class="btn-main">Ver Productos</a>
+    </div>
+    <div class="hero-carousel">
+        <div class="slide active">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_kV_YBlMuL4xUlYV97iskN-r64ccmREL-NtwUv3nb7toAnI3R84InXJ0VZnnD_own1DM&usqp=CAU" alt="Descuento">
+            <div class="caption">¡10% de Descuento en Cortes Seleccionados!</div>
+        </div>
+        <div class="slide">
+            <img src="https://carnesleomedellin.co/cdn/shop/files/combocompletocarnesleo.jpg?v=1695086010" alt="Combo">
+            <div class="caption">Combo Familiar Especial</div>
+        </div>
+        <div class="slide">
+            <img src="https://www.saborusa.com/wp-content/uploads/2021/02/cortes-de-res.webp" alt="Oferta">
+            <div class="caption">2kg de carne + 0.5kg de chorizos</div>
+        </div>
+    </div>
+</section>
+
+<!-- SECCIÓN PRODUCTOS DESTACADOS -->
+<section id="productos">
+    <h2 class="section-title">Productos Destacados</h2>
+    <div class="productos-grid">
+        <div class="producto-card">
+            <img src="https://cdntienda.pymesbulevar.com/pymes/c0ff4261-b850-4961-a509-0fa3174abf6f.webp" alt="Carne de Res">
+            <h3>Carne de Res Premium</h3>
+            <p>Cortes frescos y jugosos</p>
+            <span class="precio">Bs 60/kg</span>
+            <button>Comprar</button>
+            <button>Añadir al Carrito</button>
+        </div>
+        <div class="producto-card">
+            <img src="https://st4.depositphotos.com/4459753/29118/i/950/depositphotos_291186650-stock-photo-raw-chicken-carcass-on-the.jpg" alt="Pollo">
+            <h3>Pollo Local</h3>
+            <p>Fresco y saludable</p>
+            <span class="precio">Bs 28/kg</span>
+            <button>Comprar</button>
+            <button>Añadir al Carrito</button>
+        </div>
+        <div class="producto-card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtugnHXv6y4GNF6VvpMe7hebVMr7V9HFiHoA&s" alt="Cerdo">
+            <h3>Cerdo Seleccionado</h3>
+            <p>Cortes premium para recetas especiales</p>
+            <span class="precio">Bs 50/kg</span>
+            <button>Comprar</button>
+            <button>Añadir al Carrito</button>
+        </div>
+    </div>
+</section>
+
+<!-- SOBRE NOSOTROS -->
+<section id="sobre-nosotros">
+    <h2 class="section-title">Sobre Nosotros</h2>
+    <p>En El Buen Corte nos enfocamos en ofrecer carnes de la más alta calidad en Santa Cruz. Seleccionamos cuidadosamente cada corte para garantizar frescura, sabor y confianza.</p>
+</section>
+
+<!-- CONTACTO -->
+<section id="contacto">
+    <h2 class="section-title">Contacto</h2>
+    <p>📞 +591 70000000</p>
+    <p>📞 +591 71111111</p>
+    <p>✉ info@elbuncorte.com</p>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>&copy; 2025 El Buen Corte. Todos los derechos reservados.</p>
+    <div class="redes">
+        <a href="#">Facebook</a> | 
+        <a href="#">Instagram</a> | 
+        <a href="#">WhatsApp</a>
+    </div>
+</footer>
+
+<!-- JS CARRUSEL -->
+<script>
+let slides = document.querySelectorAll('.slide');
+let current = 0;
+
+function showSlide(index){
+    slides.forEach((slide,i)=>{
+        slide.classList.remove('active');
+        if(i===index) slide.classList.add('active');
+    });
+}
+
+function nextSlide(){
+    current++;
+    if(current >= slides.length) current = 0;
+    showSlide(current);
+}
+
+setInterval(nextSlide,2000);
+</script>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
